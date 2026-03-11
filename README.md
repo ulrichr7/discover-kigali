@@ -1,4 +1,4 @@
-# discover-kigaliDiscover Kigali
+Discover Kigali
 
 A Flutter mobile app for Kigali residents to find essential services, leisure spots, and lifestyle locations with real-time CRUD, maps, and user authentication.
 
