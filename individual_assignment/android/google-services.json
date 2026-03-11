@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "316445416581",
+    "project_id": "discoverkigali",
+    "storage_bucket": "discoverkigali.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:316445416581:android:95566aeb1e2f86bb705dec",
+        "android_client_info": {
+          "package_name": "com.discover.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB36BA7uAIGaq1xzUesz7oKR0D4QFBMQjE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
